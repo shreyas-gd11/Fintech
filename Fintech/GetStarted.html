@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <title>Get Started - Goal-Fin</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+<body class="bg-form">
+<nav class="main-nav">
+    <div class="nav-container">
+        <a href="index.html" class="nav-logo">Goal-Fin</a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#about-section">About</a></li>
+            <li><a href="index.html#how-it-works-section">How it Works</a></li>
+            <li><a href="portfolio.html">View Portfolio</a></li>
+            <li><a href="Expenses.html">Monthly Balance</a></li>
+            <li><a href="index.html#contact-section">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+            <a href="login.html" class="btn ghost">Login</a>
+            <a href="signup.html" class="btn primary">Sign Up</a>
+        </div>
+    </div>
+</nav>
+<div class="container">
+<div class="card form-card">
+<h2>Create your plan</h2>
+<form id="planForm">
+<label>Age <input id="age" type="number" min="18" placeholder="Enter your age (18+)" required></label>
+<label>Salary (₹/month) <input id="salary" type="number" min="0" placeholder="Monthly salary (₹)" required></label>
+<label>Expenses (₹/month) <input id="expenses" type="number" min="0" placeholder="Monthly expenses (₹)" required></label>
+<label>Goal Amount (₹) <input id="goalAmount" type="number" min="0" placeholder="Target goal amount (₹)" required></label>
+<label>Investment Years <input id="years" type="number" min="1" value="5" placeholder="Investment duration (years)" required></label>
+
+
+<div class="radio-row">
+<fieldset>
+    <legend class="radio-title">Term Insurance</legend>
+    <label class="radio-inline"><input name="term" type="radio" value="yes"> Yes</label>
+    <label class="radio-inline"><input name="term" type="radio" value="no" checked> No</label>
+</fieldset>
+
+
+<fieldset>
+    <legend class="radio-title">Health Insurance</legend>
+    <label class="radio-inline"><input name="health" type="radio" value="yes"> Yes</label>
+    <label class="radio-inline"><input name="health" type="radio" value="no" checked> No</label>
+</fieldset>
+
+
+<fieldset>
+    <legend class="radio-title">Emergency Fund</legend>
+    <label class="radio-inline"><input name="fund" type="radio" value="yes"> Yes</label>
+    <label class="radio-inline"><input name="fund" type="radio" value="no" checked> No</label>
+</fieldset>
+</div>
+
+
+<div class="actions">
+<button id="calculateBtn" type="button" class="btn primary">Calculate Plan</button>
+<a href="index.html" class="btn ghost">Back</a>
+</div>
+
+
+<div id="result" class="result-card" style="display:none"></div>
+<div id="advice" class="advice-card" style="display:none"></div>
+
+
+<div id="continueWrap" style="display:none;text-align:center;margin-top:14px">
+<button id="confirmBtn" type="button" class="btn primary">Confirm Plan & Go Home</button>
+</div>
+</form>
+</div>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>

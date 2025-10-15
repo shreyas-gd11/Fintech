@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Goal-Fin</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-form">
+    <div class="container">
+        <div class="card center-card form-card" style="max-width: 480px;">
+            <h2>Login to Goal-Fin</h2>
+            <p class="subtitle">Welcome back! Please enter your details.</p>
+            <form id="loginForm" onsubmit="return false;">
+                <label>Email Address / Client ID
+                    <input type="text" id="loginIdentifier" placeholder="Enter your email or client ID" required>
+                </label>
+                <label>Password
+                    <input type="password" id="loginPassword" placeholder="Enter your password" required>
+                </label>
+                <div class="actions"><button id="loginBtn" class="btn primary">Login</button></div>
+                <p class="form-footer">Don't have an account? <a href="signup.html">Sign Up</a></p>
+            </form>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
