@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Home - Goal-Fin</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body class="bg-form">
+<nav class="main-nav">
+    <div class="nav-container">
+        <a href="index.html" class="nav-logo">Goal-Fin</a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#about-section">About</a></li>
+            <li><a href="index.html#how-it-works-section">How it Works</a></li>
+            <li><a href="portfolio.html">View Portfolio</a></li>
+            <li><a href="Expenses.html">Monthly Balance</a></li>
+            <li><a href="index.html#contact-section">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+            <a href="login.html" class="btn ghost">Login</a>
+            <a href="signup.html" class="btn primary">Sign Up</a>
+        </div>
+</nav>
+<div class="container">
+    <main class="card dashboard">
+        <article class="left">
+            <h2>Your Plan Summary</h2>
+            <div id="summary" class="summary-box"></div>
+
+            <div class="controls">
+                <button id="editFullPlanBtn" type="button" class="btn ghost">Edit Full Plan</button>
+                <button id="adjustAllocationBtn" type="button" class="btn secondary">Adjust Allocation</button>
+            </div>
+
+            <div class="info-text">
+                <p><strong>Investment Risk Notice:</strong> Investments are subject to market risk. The returns are calculated based on long-term investments (minimum 5 years). Please proceed wisely before making changes.</p>
+            </div>
+
+            <div class="caution" style="margin-top: 12px;">
+                <strong>⚠️ Caution:</strong> Investments are subject to market risk.<br>
+                The returns are calculated based on a long-term horizon (minimum 5 years).
+            </div>
+        </article>
+
+        <section class="right">
+            <canvas id="pieChart" width="420" height="420">
+                A pie chart showing the breakdown of your monthly investments.
+            </canvas>
+            <div class="progress-row">
+                <div id="progressPercent" class="progress-percent"></div>
+                <div class="progress-bar"><i id="progressFill" style="width:0%"></i></div>
+            </div>
+        </section>
+    </main>
+</div>
+
+<script src="script.js"></script>
+
+<!-- Allocation Adjustment Popup -->
+<div id="allocationPopup" class="popup" style="display:none">
+    <div class="popup-card">
+        <h4>Adjust Investment Allocation</h4>
+        <p class="subtitle" style="margin-bottom: 12px;">Modify the percentages for your monthly investment. Total must be 100%.</p>
+        <div id="allocation-inputs">
+            <!-- Dynamic inputs will be inserted here by JS -->
+        </div>
+        <div class="allocation-footer">
+            <strong>Total: <span id="allocationTotal">100%</span></strong>
+            <button id="saveAllocationBtn" type="button" class="btn primary">Update & Recalculate</button>
+        </div>
+        <div id="risk-analysis" class="advice-card" style="display:none; margin-top: 12px;"></div>
+    </div>
+</div>
+</body>
+</html>

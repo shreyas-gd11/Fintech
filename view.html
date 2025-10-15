@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Angel One - Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card center-card form-card" style="max-width: 480px;">
+            <h2>Login to your Demat Account</h2>
+            <p class="subtitle">Enter your details to link and view your portfolio.</p>
+            <form onsubmit="return false;">
+                <div class="login-tabs">
+                    <div class="login-tab active" data-type="phone">Phone Number</div>
+                    <div class="login-tab" data-type="clientid">Client ID</div>
+                </div>
+                <label>
+                    <input type="text" id="loginIdentifier" placeholder="Enter 10-digit mobile number">
+                </label>
+                <label id="secondFactorLabel" style="display: none;">Enter OTP
+                    <input type="text" id="secondFactorInput" placeholder="Enter 6-digit OTP" style="margin-top: 12px;" autocomplete="one-time-code">
+                </label>
+                <div class="actions"><button id="viewLoginBtn" class="btn primary">Login</button></div>
+                <div class="divider"><span>OR</span></div>
+                <div class="actions">
+                    <button class="btn secondary google-btn">
+                        <img src="https://www.google.com/favicon.ico" alt="Google icon" width="16" height="16"> Continue with Google
+                    </button>
+                </div>
+                <p class="form-footer">Don't have an account? <a href="signup.html">Sign Up</a></p>
+            </form>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

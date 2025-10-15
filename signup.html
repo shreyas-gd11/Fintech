@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - Goal-Fin</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-form">
+    <div class="container">
+        <div class="card center-card form-card" style="max-width: 480px;">
+            <h2>Create an Account</h2>
+            <p class="subtitle">Join Goal-Fin to start planning your financial future.</p>
+            <form onsubmit="return false;">
+                <label>Full Name
+                    <input type="text" placeholder="Enter your full name" required>
+                </label>
+                <label>Phone Number
+                    <input type="tel" placeholder="Enter 10-digit mobile number" required pattern="[0-9]{10}">
+                </label>
+                <label>Email Address
+                    <input type="email" placeholder="Enter your email" required>
+                </label>
+                <label>Age
+                    <input type="number" placeholder="Enter your age" min="18" required>
+                </label>
+                <fieldset class="radio-row" style="justify-content: flex-start;">
+                    <legend class="radio-title">Gender</legend>
+                    <label class="radio-inline"><input name="gender" type="radio" value="male" required> Male</label>
+                    <label class="radio-inline"><input name="gender" type="radio" value="female"> Female</label>
+                    <label class="radio-inline"><input name="gender" type="radio" value="other"> Other</label>
+                </fieldset>
+                <label>Password
+                    <div class="password-wrapper">
+                        <input type="password" id="signupPassword" placeholder="Create a password" required minlength="8">
+                        <button type="button" id="togglePassword" class="password-toggle-btn">Show</button>
+                    </div>
+                </label>
+                <div class="actions"><button id="createAccountBtn" class="btn primary">Create Account</button></div>
+                <p class="form-footer">Already have an account? <a href="login.html">Login</a></p>
+            </form>
+        </div>
+    </div>
+</body>
+<script src="script.js"></script>
+</html>
